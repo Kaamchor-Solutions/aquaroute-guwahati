@@ -340,3 +340,13 @@ npm run deploy
 
 `REPORTER_SALT` is what keeps the rate-limit column from being a list of IP addresses.
 Set it before you take a single real report.
+
+## Who builds this
+
+Built by [Kaamchor](https://bekaamchor.com/?utm_source=github&utm_medium=readme&utm_campaign=aquaroute-guwahati),
+a small team that connects the tools a business already uses to AI, with a person keeping the
+final say. If this looks like a problem you have,
+[book a free 30-minute call](https://bekaamchor.com/contact?utm_source=github&utm_medium=readme&utm_campaign=aquaroute-guwahati)
+or write to [hello@bekaamchor.com](mailto:hello@bekaamchor.com).
+More: [demos](https://github.com/Kaamchor-Solutions/demos) ·
+[all Kaamchor repos](https://github.com/Kaamchor-Solutions).
