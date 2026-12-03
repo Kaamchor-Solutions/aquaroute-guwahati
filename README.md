@@ -3,6 +3,10 @@
 Live rain, the localities known to waterlog, and a plain verdict on whether the route
 you are about to drive goes through one.
 
+**Live:** <https://aquaroute-guwahati.work-jesuneelkamal.workers.dev/> · flood dashboard: <https://aquaroute-guwahati.work-jesuneelkamal.workers.dev/dashboard>
+
+[![AquaRoute map of Guwahati with waterlogging zones](docs/media/app.jpg)](https://aquaroute-guwahati.work-jesuneelkamal.workers.dev/)
+
 ## Run it
 
 ```bash
